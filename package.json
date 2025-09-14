@@ -1,0 +1,40 @@
+{
+  "name": "accessimap-hackathon",
+  "version": "1.0.0",
+  "description": "AccessiMap - Accessibility mapping platform for people with disabilities",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "cd frontend && npm test && cd ../backend && npm test",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": [
+    "accessibility",
+    "mapping",
+    "disability",
+    "inclusion",
+    "social-good",
+    "hackathon"
+  ],
+  "author": "AccessiMap Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/accessimap-hackathon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/accessimap-hackathon/issues"
+  },
+  "homepage": "https://github.com/yourusername/accessimap-hackathon#readme"
+}
